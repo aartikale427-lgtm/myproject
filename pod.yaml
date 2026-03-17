@@ -4,5 +4,4 @@ metadata:
   name: nginx-pod
 spec:
   containers:
-  - name: nginx
-    image: nginx
+  - name: ngin
